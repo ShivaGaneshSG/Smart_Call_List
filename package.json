@@ -6,21 +6,36 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "vitest run",
+    "reset-seed": "tsx --env-file=.env src/db/reset-seed.ts",
+    "seed-demo-history": "tsx --env-file=.env src/db/seed-demo-history.ts"
   },
   "dependencies": {
+    "@google/genai": "^3.12.0",
+    "@neon/config": "^1.18.1",
+    "@neon/env": "^2.1.30",
+    "@neondatabase/serverless": "^1.2.2",
     "next": "16.5.3",
+    "pg": "^8.23.1",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "recharts": "^3.11.3",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
+    "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
+    "playwright": "^1.66.1",
     "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "tsx": "^4.23.16",
+    "typescript": "^5",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
   }
 }
